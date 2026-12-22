@@ -4,8 +4,7 @@
 
 ### Hi, I'm Saurabh.
 
-I build products, start to finish.<br>
-I care about whether the thing works and whether someone would want to use it. What it's written in comes after that.
+I build stuff - Just for the fun of it.<br>
 
 <br>
 
